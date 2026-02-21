@@ -1,0 +1,29 @@
+baseURL = 'https://lovedywm.github.io/'
+languageCode = 'zh-cn'
+title = 'LoveDywm 个人网站'
+theme = 'ananke'
+
+[params]
+description = '一个使用Hugo构建的个人网站'
+author = 'LoveDywm'
+social = [
+  { twitter = "https://twitter.com" },
+  { github = "https://github.com" },
+]
+
+[menu]
+  [[menu.main]]
+    identifier = "home"
+    name = "首页"
+    url = "/"
+    weight = 1
+  [[menu.main]]
+    identifier = "about"
+    name = "关于"
+    url = "/about/"
+    weight = 2
+  [[menu.main]]
+    identifier = "posts"
+    name = "文章"
+    url = "/posts/"
+    weight = 3
